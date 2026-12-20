@@ -8,9 +8,9 @@ Satish Namballa, "Advanced Technologies and Innovations in Supply Chains: Artifi
 
 | Folder | What it contains |
 |---|---|
-| `experiments/` | Scripts for experiments E1 to E4, the benchmarks (Section 12.2), and the sensitivity analysis (Section 11.6) |
-| `llm_eval/` | Shadow-mode evaluation and calibration of the LLM confidence gate (Algorithm 5, Section 9.3) |
-| `results/` | JSON result files for every table in Sections 9.4, 11, and 12 (LLM shadow evaluation in `results/llm_eval/`) |
+| `experiments/` | Scripts for experiments E1 to E4, the benchmarks and the sensitivity analysis (Section 10.6) |
+| `llm_eval/` | Shadow-mode evaluation and calibration of the LLM confidence gate (Algorithm 5, Sections 8.2 and 8.3) |
+| `results/` | JSON result files for every result in Sections 8.3 and 10 (LLM shadow evaluation in `results/llm_eval/`) |
 | `figures/` | Script that draws Figures 1 to 5 |
 | `data/` | Place the M5 CSV files here (not included) |
 
@@ -18,13 +18,13 @@ Satish Namballa, "Advanced Technologies and Innovations in Supply Chains: Artifi
 
 | Script | Experiment | Chapter table |
 |---|---|---|
-| `e1_forecast.py`, `e1_eval.py` | E1: stacked demand forecasting on 300 M5 series | Table 6 |
-| `e2_inventory.py` | E2: replenishment simulation and layer ablation | Table 7 |
-| `e3_robots.py` | E3: multi-robot task allocation (discrete-event simulation) | Table 8 |
-| `e4_coldchain.py` | E4: cold chain exposure estimation | Table 9 |
-| `e5_bench.py` | Single-node computational benchmarks | Table 10 |
-| `sens.py` | Sensitivity analysis for E2 to E4 | Tables 11 and 12 |
-| `../llm_eval/llm_eval.py` | Shadow evaluation of the LLM confidence gate (Qwen2.5 7B via Ollama) | Table 4 |
+| `e1_forecast.py`, `e1_eval.py` | E1: stacked demand forecasting on 300 M5 series | Table 3 |
+| `e2_inventory.py` | E2: replenishment simulation and layer ablation | Table 4 |
+| `e3_robots.py` | E3: multi-robot task allocation (discrete-event simulation) | Table 5 |
+| `e4_coldchain.py` | E4: cold chain exposure estimation | Section 10.5 (text) |
+| `e5_bench.py` | Single-node computational benchmarks | Section 10.6 (text) |
+| `sens.py` | Sensitivity analysis for E2 to E4 | Section 10.6 (full tables in `results/`) |
+| `../llm_eval/llm_eval.py` | Shadow evaluation of the LLM confidence gate (Qwen2.5 7B via Ollama) | Table 2 |
 
 ## Data
 
