@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the book chapter."
+title: "Supply Chain Intelligence Experiments (CRC_046)"
+authors:
+  - family-names: Namballa
+    given-names: Satish
+    orcid: "https://orcid.org/0009-0003-5612-8281"
+license: MIT
+preferred-citation:
+  type: book-section
+  title: "Advanced Technologies and Innovations in Supply Chains: Artificial Intelligence, Machine Learning, IoT, Robotics, and Automation"
+  authors:
+    - family-names: Namballa
+      given-names: Satish
+  collection-title: "Distributed Intelligence: Enhancing Operations and Supply Chain Management using Distributed Computing"
+  publisher:
+    name: "CRC Press, Taylor & Francis"
